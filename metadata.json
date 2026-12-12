@@ -1,0 +1,6 @@
+{
+  "name": "TimeWise",
+  "description": "Plan Smarter. Schedule Better. Resolve Conflicts Faster. Automated Academic Timetable & Room Conflict Resolution Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Build files
+build/
+dist/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Other files
+.DS_Store
+*.log
